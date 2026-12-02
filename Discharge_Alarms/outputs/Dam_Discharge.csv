@@ -1,0 +1,4 @@
+UniqueId,LocationIdentifier,SiteName,Parameter,Unit,Timestamp,Value,Timestamp_1hr,Value_1hr,Timestamp_day,Value_day,Delta_Day,Status,LowAlarm,HighAlarm,DeltaAlarm,Publish
+d46ead4630a04b5792ed76f3647026be,76F 1800,Nevada Creek Above Reservoir,Discharge,ft^3/s,Dec-02 07:00,19.396710396165386,Dec-02 06:15,19.396710396165386,Dec-01 07:15,19.396710396165386,0.0,OK,,150,,True
+29ec6656a3f54e40bd6451a3f85a986d,76F 2000,Nevada Creek Below Reservior,Discharge,ft^3/s,Dec-02 07:15,6.336345687276328,Dec-02 06:30,5.901216978229216,Dec-01 07:30,6.116592926157366,0.2,LowAlarm,10.5,10000,,True
+93a2769ed5c24ff3bf55d75cbc8dc2cd,41K 4000,Nilan East Canal blw Reservoir,Discharge,ft^3/s,null,null,null,null,null,null,,NoData,,0,,True

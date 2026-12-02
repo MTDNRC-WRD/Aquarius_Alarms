@@ -1,9 +1,9 @@
 UniqueId,LocationIdentifier,SiteName,Parameter,Timestamp,Value,Unit,LowAlarm,HighAlarm,Publish
-c70cd139c53b46c5b6f518a20bac0e07,40J 08900,"Beaver Creek abv Reservoir nr Havre, MT",Voltage,Nov-08 23:00,11.3,V,11.5,15.0,True
-38a790a6548d4fabaccc774ba38624a2,41J 02000,"Sheep Creek nr Adams Creek Road, MT",Stage,Nov-08 22:30,1.17,ft,1.2,1.8,True
-bc8707aa56d54486bd4f89936c6d1063,41J 04900,"Moose Creek nr White Sulphur Springs, MT",Stage,Nov-08 22:30,1.17,ft,1.2,2.3,True
-496aab34bacf49a49d246fb90e87b8f2,41O 03000,Teton River above Springhill,Stage,Nov-08 23:15,3.46,ft,3.5,4.0,True
-bbf4c95f97aa4814a716081fb38f2da5,41O 05000,Teton River above Hwy 221 bridge,Stage,Nov-08 23:00,2.16,ft,1.8,2.1,True
-96058ffb6bb14415909e4f89f023339f,41O 07900,"Teton River nr Dutton, MT",Stage,Nov-08 22:45,2.15,ft,1.5,2.0,True
-618dc19d7ff74c879e6c6e3e1020f8f0,76LJ 07500,Mill Creek below Creston Hatchery,Stage,Nov-08 23:15,1.37,ft,0.9,1.2,True
-ae646ca55a3943ee959e18694c5bf972,76HE 09700,"Tin Cup Creek nr Darby, MT",Stage,Nov-08 23:15,2.97,ft,3.1,3.7,True
+8bbca84711f846eb873c28dcd649394e,40B 07000,"Petrolia Reservoir nr Winnett, MT",Lake res elevation,Dec-01 23:15,16.2,ft,2880.0,2902.1,True
+a1d669d84e094022b3995d506381709d,41A 01000,Red Rock River abv Lime Reservoir,Water Temp,Dec-01 23:45,-0.18,degC,0.0,30.0,True
+d92675de2372485db8750fb7c2ccd36c,41D 05000,"Big Hole River at Miner Creek nr Jackson, MT",Stage,0,0.0,ft,0.01,12.0,True
+f5d2fbd3c9544f83a4005333cf7db9b0,41H 08950,Sourdough Creek above City Intake,Stage,Dec-01 23:00,0.98,ft,1.0,1.8,True
+abf605b0340b45319e75af6f29183abc,41J 06000,"Sheep Creek nr White Sulphur Springs, MT",Water Temp,Dec-01 22:30,-0.26,degC,0.0,30.0,True
+496aab34bacf49a49d246fb90e87b8f2,41O 03000,Teton River above Springhill,Stage,Dec-01 23:15,3.49,ft,3.5,4.0,True
+46a4a80157fa45caa1fa49cee03b1338,76F 02900,"Nevada Cr nr Helmville, MT",Voltage,Dec-01 22:00,11.07,V,11.5,15.0,True
+618dc19d7ff74c879e6c6e3e1020f8f0,76LJ 07500,Mill Creek below Creston Hatchery,Stage,Dec-01 23:15,1.26,ft,0.9,1.2,True
